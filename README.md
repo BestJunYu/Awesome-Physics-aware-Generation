@@ -308,6 +308,7 @@
 19. **WebotsTM: Professional Mobile Robot Simulation**. *Olivier Michel*, arXiv, 2004. [Paper](https://arxiv.org/pdf/cs/0412052)
 
 20. **XPBD: Position-based simulation of compliant constrained dynamics**. *Miles Macklin, Matthias Müller, Nuttapong Chentanez*, Proceedings - Motion in Games 2016: 9th International Conference on Motion in Games, MIG 2016, 2016. [Paper](https://dl.acm.org/doi/10.1145/2994258.2994272)
+21. **BotsTest AI Lab: Browser-based 3D Robotics & Physics Simulation Workbench (MuJoCo WASM + Rapier3D + Cannon-es)**. [Website](https://ai.botstest.com/)
 
 
 
